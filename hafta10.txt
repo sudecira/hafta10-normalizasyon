@@ -1,0 +1,33 @@
+create database dagitim_şirketi
+go
+
+use dagitim_şirketi
+go
+
+create table müşteriler(
+müşteri_no int,
+şehir_kodu int);
+
+create table şehirler(
+şehir_adi varchar(50),
+ilçe_adi varchar(50));
+
+///////////////////////////////////////////////////////////////
+
+insert into şehirler(şehir_adi,ilçe_adi) values('istanbul','silivri');
+insert into şehirler(şehir_adi,ilçe_adi) values('istanbul','beylikdüzü');
+insert into şehirler(şehir_adi,ilçe_adi) values('antalya','kaş');
+insert into şehirler(şehir_adi,ilçe_adi) values('istanbul','kalkan');
+
+/////////////////////////////////////////////////////////////////////
+CREATE  DATABASE deneme
+go
+
+use deneme
+go
+
+create table il(
+kodu int primary key,
+il_adi varchar(50));
+
+insert into il(kodu,ai_adi) values(34,'istanbul');
